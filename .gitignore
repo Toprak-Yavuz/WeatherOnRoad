@@ -1,0 +1,14 @@
+# Local tooling / handoff material — not part of the published site
+.claude/
+CLAUDE.md
+design_handoff_weatheronroad_material_standard/
+
+node_modules/
+dist/
+dist-ssr/
+*.local
+.DS_Store
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
